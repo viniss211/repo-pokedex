@@ -1,0 +1,16 @@
+{
+  "vendor": "acctglobal",
+  "name": "pokedex-react",
+  "version": "1.0.0",
+  "title": "Pokedex React App",
+  "description": "App React que exibe o formulário da Pokédex integrado ao backend",
+  "builders": {
+    "react": "3.x",
+    "docs": "0.x"
+  },
+  "dependencies": {
+    "acctglobal.backend-pokedex": "1.x",
+    "vtex.styleguide": "9.x"
+  },
+  "$schema": "https://raw.githubusercontent.com/vtex/node-vtex-api/master/gen/manifest.schema"
+}
